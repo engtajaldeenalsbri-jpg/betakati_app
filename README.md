@@ -3,7 +3,7 @@
 **Betakati** is a premium Flutter-based digital business card featuring a sleek Glassmorphic UI. It integrates interactive contact options for WhatsApp, Email, and Location, alongside social links for GitHub, Instagram, and Facebook. Designed with the Cairo font and FontAwesome icons, it offers a professional and modern way to share your profile.
 
 ## 🎓 Educational Purpose
-*    **This app is specifically designed as a training application for language learning. By engaging with visual matching tasks, learners can improve their memory retention and conceptual understanding in a gamified environment.
+* This app is specifically designed as a training application for language learning. By engaging with visual matching tasks, learners can improve their memory retention and conceptual understanding in a gamified environment.
 
 
 ## ✨ Features
